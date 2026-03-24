@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>My Tasks</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+    <div class="card form-card">
+        <h3>Add Task</h3>
+        <input id="title" placeholder="Title">
+        <input id="desc" placeholder="Description">
+        <button onclick="createTask()">Add Task</button>
+    </div>
+
+    <div id="tasks" class="tasks-grid"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
